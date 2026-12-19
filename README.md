@@ -45,12 +45,12 @@ HMSCI/
 ├── application/               # CodeIgniter app (controllers, models, config, views)
 ├── assets/                    # CSS, JS, images
 ├── css/
-├── DATABASE FILE/
+├── database/
 │   ├── hmsci.sql              # full database dump (import this)
 │   ├── db.sql
 │   └── 01 LOGIN DETAILS & PROJECT INFO.txt
 ├── includes/
-├── Screenshorts/              # README screenshots
+├── screenshots/               # README screenshots
 ├── system/                    # CodeIgniter core
 ├── template/                  # layout templates
 ├── uploads/                   # uploaded files / profile images
@@ -71,14 +71,14 @@ HMSCI/
    ```sql
    CREATE DATABASE hmsci;
    ```
-   Then import `DATABASE FILE/hmsci.sql` (via phpMyAdmin or CLI:
-   `mysql -u root -p hmsci < "DATABASE FILE/hmsci.sql"`).
+   Then import `database/hmsci.sql` (via phpMyAdmin or CLI:
+   `mysql -u root -p hmsci < "database/hmsci.sql"`).
 3. Update the database credentials in `application/config/database.php` if your MySQL user/password differ from the defaults.
 4. Start Apache and MySQL, then open:
    ```text
    http://localhost/HMSCI
    ```
-5. Log in with the sample admin account from `DATABASE FILE/01 LOGIN DETAILS & PROJECT INFO.txt`:
+5. Log in with the sample admin account from `database/01 LOGIN DETAILS & PROJECT INFO.txt`:
    - **Email:** `admin@tamilnadu.com`
    - **Password:** `Admin@123`
 
@@ -88,12 +88,12 @@ HMSCI/
 
 | Preview | Description |
 | --- | --- |
-| ![RBAC](Screenshorts/1_RBAC.png) | Role-Based Access Control (RBAC) |
-| ![Login](Screenshorts/2_Login.png) | Login page |
-| ![Admin Dashboard](Screenshorts/3_Admin_DashBoard.png) | Admin dashboard |
-| ![Attendance](Screenshorts/4_Attendance.png) | Attendance tracker |
-| ![Doctor Attendance Log](Screenshorts/5_Doctor_attendance_log.png) | Doctor attendance log |
-| ![Patient Prescription](Screenshorts/6_Patient_Presc.png) | Patient prescription |
+| ![RBAC](screenshots/1_RBAC.png) | Role-Based Access Control (RBAC) |
+| ![Login](screenshots/2_Login.png) | Login page |
+| ![Admin Dashboard](screenshots/3_Admin_DashBoard.png) | Admin dashboard |
+| ![Attendance](screenshots/4_Attendance.png) | Attendance tracker |
+| ![Doctor Attendance Log](screenshots/5_Doctor_attendance_log.png) | Doctor attendance log |
+| ![Patient Prescription](screenshots/6_Patient_Presc.png) | Patient prescription |
 
 ---
 
